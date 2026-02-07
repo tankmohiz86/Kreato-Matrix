@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreato Matrix | Digital Innovation Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-k">K</span>REATO MATRIX
+            </div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cta-button">Let's Talk</button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tag" data-aos="fade-up">Digital Excellence Redefined</div>
+                <h1 data-aos="fade-up" data-aos-delay="100">
+                    Crafting Tomorrow's
+                    <span class="gradient-text">Digital Experiences</span>
+                </h1>
+                <p data-aos="fade-up" data-aos-delay="200">
+                    We blend strategic thinking, creative excellence, and cutting-edge technology to transform brands and create unforgettable digital experiences.
+                </p>
+                <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                    <a href="#contact" class="primary-btn">
+                        <span>Start Your Journey</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#portfolio" class="secondary-btn">
+                        <span>Explore Our Work</span>
+                    </a>
+                </div>
+                <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-item">
+                        <div class="stat-number">250+</div>
+                        <div class="stat-label">Projects Delivered</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Industry Awards</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="200">
+                <div class="floating-orb orb-1"></div>
+                <div class="floating-orb orb-2"></div>
+                <div class="floating-orb orb-3"></div>
+                <div class="hero-image-container">
+                    <div class="hero-card card-1">
+                        <div class="card-icon">🎯</div>
+                        <div class="card-content">
+                            <h4>Strategy</h4>
+                            <p>Data-driven insights</p>
+                        </div>
+                        <div class="card-metric">+340%</div>
+                    </div>
+                    <div class="hero-card card-2">
+                        <div class="card-icon">✨</div>
+                        <div class="card-content">
+                            <h4>Design</h4>
+                            <p>Award-winning creativity</p>
+                        </div>
+                        <div class="card-metric">15 Awards</div>
+                    </div>
+                    <div class="hero-card card-3">
+                        <div class="card-icon">🚀</div>
+                        <div class="card-content">
+                            <h4>Growth</h4>
+                            <p>ROI-focused results</p>
+                        </div>
+                        <div class="card-metric">250+ Clients</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">What We Do</span>
+            <h2>Comprehensive Digital Solutions</h2>
+            <p>End-to-end services that transform businesses and captivate audiences</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-number">01</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">💡</div>
+                </div>
+                <h3>Digital Marketing</h3>
+                <p>Strategic campaigns across SEO, PPC, social media, and content marketing that drive measurable growth and brand awareness.</p>
+                <ul class="service-features">
+                    <li>SEO & Content Strategy</li>
+                    <li>Social Media Management</li>
+                    <li>PPC & Paid Advertising</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-number">02</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">🎨</div>
+                </div>
+                <h3>Brand Identity</h3>
+                <p>Comprehensive brand development from strategy to visual identity that creates lasting impressions and builds equity.</p>
+                <ul class="service-features">
+                    <li>Brand Strategy & Positioning</li>
+                    <li>Visual Identity Design</li>
+                    <li>Brand Guidelines</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-number">03</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">⚡</div>
+                </div>
+                <h3>Web Development</h3>
+                <p>Custom web applications and responsive websites built with modern frameworks for performance and scalability.</p>
+                <ul class="service-features">
+                    <li>Custom Web Applications</li>
+                    <li>E-Commerce Solutions</li>
+                    <li>Progressive Web Apps</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-number">04</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">📱</div>
+                </div>
+                <h3>Mobile Solutions</h3>
+                <p>Native and cross-platform mobile applications that deliver exceptional user experiences on any device.</p>
+                <ul class="service-features">
+                    <li>iOS & Android Apps</li>
+                    <li>Cross-Platform Development</li>
+                    <li>App Store Optimization</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-number">05</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">☁️</div>
+                </div>
+                <h3>Cloud Services</h3>
+                <p>Enterprise cloud solutions including infrastructure, migration, and optimization for maximum efficiency.</p>
+                <ul class="service-features">
+                    <li>Cloud Infrastructure</li>
+                    <li>Migration & Integration</li>
+                    <li>DevOps & Automation</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-number">06</div>
+                <div class="service-icon-wrapper">
+                    <div class="service-icon">📊</div>
+                </div>
+                <h3>Analytics & Insights</h3>
+                <p>Advanced analytics and business intelligence solutions that transform data into actionable insights.</p>
+                <ul class="service-features">
+                    <li>Business Intelligence</li>
+                    <li>Data Visualization</li>
+                    <li>Predictive Analytics</li>
+                </ul>
+                <a href="#" class="service-link">
+                    <span>Explore Service</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="process-bg"></div>
+        <div class="process-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Our Approach</span>
+                <h2>A Proven Process for Success</h2>
+                <p>From discovery to delivery, we ensure every project exceeds expectations</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step" data-aos="fade-right" data-aos-delay="100">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery & Research</h3>
+                        <p>We begin by understanding your business, goals, target audience, and competitive landscape through comprehensive research and stakeholder interviews.</p>
+                        <div class="step-details">
+                            <span>Market Analysis</span>
+                            <span>User Research</span>
+                            <span>Competitor Audit</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-right" data-aos-delay="200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Strategy & Planning</h3>
+                        <p>Develop comprehensive strategies based on insights, defining clear objectives, KPIs, and roadmaps for success.</p>
+                        <div class="step-details">
+                            <span>Strategic Planning</span>
+                            <span>Content Strategy</span>
+                            <span>Tech Stack Selection</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-right" data-aos-delay="300">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Design & Development</h3>
+                        <p>Bring concepts to life with award-winning design, robust development, and meticulous attention to detail.</p>
+                        <div class="step-details">
+                            <span>UI/UX Design</span>
+                            <span>Development</span>
+                            <span>Quality Assurance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-step" data-aos="fade-right" data-aos-delay="400">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Launch & Optimize</h3>
+                        <p>Deploy solutions with precision and continuously optimize based on performance data and user feedback.</p>
+                        <div class="step-details">
+                            <span>Deployment</span>
+                            <span>Performance Monitoring</span>
+                            <span>Continuous Optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-header" data-aos="fade-up">
+            <span class="section-tag">Our Work</span>
+            <h2>Featured Projects</h2>
+            <p>Showcasing our best work across industries and disciplines</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="100">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">E-Commerce</span>
+                        <h3>Luxury Retail Platform</h3>
+                        <p>Complete digital transformation increasing conversions by 340% through strategic UX optimization and brand elevation.</p>
+                        <a href="#" class="portfolio-link">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Branding</span>
+                        <h3>Tech Startup Rebrand</h3>
+                        <p>Full brand identity redesign and digital strategy for emerging technology leader in the AI space.</p>
+                        <a href="#" class="portfolio-link">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Mobile App</span>
+                        <h3>FinTech Mobile Platform</h3>
+                        <p>Award-winning mobile banking app with 500K+ downloads and 4.8★ rating on app stores.</p>
+                        <a href="#" class="portfolio-link">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-aos="zoom-in" data-aos-delay="400">
+                <div class="portfolio-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">SaaS</span>
+                        <h3>Enterprise Cloud Platform</h3>
+                        <p>Scalable SaaS platform serving Fortune 500 clients with advanced analytics and AI capabilities.</p>
+                        <a href="#" class="portfolio-link">View Case Study →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Client Love</span>
+                <h2>What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Kreato Matrix transformed our digital presence completely. Their strategic approach and creative excellence resulted in a 340% increase in conversions."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div>
+                            <div class="author-name">Sarah Mitchell</div>
+                            <div class="author-title">CEO, LuxeRetail</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Working with Kreato Matrix was an absolute pleasure. They delivered beyond our expectations and the results speak for themselves."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JC</div>
+                        <div>
+                            <div class="author-name">James Chen</div>
+                            <div class="author-title">Founder, TechVenture</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Their expertise in mobile development is unmatched. Our app achieved 500K downloads in the first year thanks to their brilliant execution."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ER</div>
+                        <div>
+                            <div class="author-name">Emily Rodriguez</div>
+                            <div class="author-title">CTO, FinanceFlow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="cta-container" data-aos="fade-up">
+            <h2>Ready to Transform Your Digital Presence?</h2>
+            <p>Let's collaborate to create something extraordinary that drives real results.</p>
+            <form class="cta-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="primary-btn">
+                    <span>Get Started</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </form>
+            <p class="cta-subtext">Or schedule a call: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-k">K</span>REATO MATRIX
+                    </div>
+                    <p>Transforming businesses through innovative digital solutions, creative excellence, and strategic thinking.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">tw</a>
+                        <a href="#" aria-label="Instagram">ig</a>
+                        <a href="#" aria-label="Dribbble">dr</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Digital Marketing</a></li>
+                        <li><a href="#">Brand Identity</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Mobile Apps</a></li>
+                        <li><a href="#">Cloud Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Process</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:hello@kreatomatrix.com">hello@kreatomatrix.com</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Innovation Street<br>San Francisco, CA 94105</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kreato Matrix. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
